@@ -52,7 +52,6 @@
 |-----------|-----------|
 | **Midpoint Circle Algorithm** | Sun body (3 concentric gradient layers) |
 | **Bresenham's Line Algorithm** | Sun rays (8 directional beams) |
-| **DDA Line Drawing Algorithm** | Football field boundary & goal post lines |
 
 ---
 
@@ -108,7 +107,7 @@ g++ main.cpp -o main.exe -lfreeglut -lopengl32 -lglu32 -lwinmm
 | Rectangle | `GL_QUADS` | Buildings, road, field, vehicles |
 | Triangle | `GL_TRIANGLES` | Tree canopy, human feet, rooftops |
 | Line | `GL_LINES` | Window frames, gate bars, outlines |
-| Point | `GL_POINTS` | Bresenham rays, DDA field lines |
+| Point | `GL_POINTS` | Bresenham sun rays |
 | Polygon | `GL_POLYGON` | Human face, building panels |
 | Filled Circle | `GL_TRIANGLE_FAN` | Wheels, football, sun, clouds |
 
