@@ -1,3 +1,5 @@
+![DIU Campus](docs/cover.svg)
+
 # 🏫 DIU Campus — OpenGL Computer Graphics Project
 
 <p align="center">
@@ -161,8 +163,11 @@ void timerFunc(int value) {
 
 ## 👨‍💻 Author
 
-**Shouvik** — Computer Science & Engineering  
-Daffodil International University  
+**Shouvik Dhali** — CSE graduate, Daffodil International University; research & development
+
+- GitHub: https://github.com/shouvikofficial
+- Portfolio: https://shouvikdhali.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/mehshouvik420  
 
 ---
 

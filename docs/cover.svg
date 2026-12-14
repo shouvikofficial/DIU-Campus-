@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" font-family="Segoe UI, Arial, sans-serif">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#4c1d95"/></linearGradient></defs>
+  <rect width="1200" height="400" fill="url(#g)"/>
+  <rect x="900" y="190" width="220" height="130" fill="#ffffff" fill-opacity="0.13"/><path d="M885 195 L1010 120 L1135 195 Z" fill="#a78bfa" fill-opacity="0.85"/><rect x="985" y="245" width="50" height="75" fill="#1e1b4b"/><circle cx="1010" cy="205" r="16" fill="#ffffff" fill-opacity="0.8"/>
+  <rect x="70" y="72" width="64" height="6" rx="3" fill="#a78bfa"/>
+  <text x="70" y="158" font-size="62" font-weight="700" fill="#ffffff">DIU Campus</text>
+  <text x="70" y="212" font-size="27" fill="#dbeafe">An OpenGL / GLUT campus scene in C++</text>
+  <rect x="70" y="292" width="61" height="38" rx="19" fill="#ffffff" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.7"/><text x="100.5" y="317" text-anchor="middle" font-size="17" fill="#ffffff">C++</text><rect x="147" y="292" width="94" height="38" rx="19" fill="#ffffff" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.7"/><text x="194.0" y="317" text-anchor="middle" font-size="17" fill="#ffffff">OpenGL</text><rect x="257" y="292" width="72" height="38" rx="19" fill="#ffffff" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.7"/><text x="293.0" y="317" text-anchor="middle" font-size="17" fill="#ffffff">GLUT</text>
+</svg>
